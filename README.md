@@ -15,5 +15,5 @@
 <img width="1733" height="492" alt="Capture d&#39;écran 2026-03-18 053203" src="https://github.com/user-attachments/assets/ce4c4ac6-90cd-4c2d-bc29-1f28bd1eaabc" />
 <img width="1823" height="482" alt="Capture d&#39;écran 2026-03-18 053226" src="https://github.com/user-attachments/assets/e518fc17-819a-4ae2-904a-7e0503a71cca" />
 
-### La Suppresion d'un utilisateur :
+### La Suppression d'un utilisateur :
 <img width="1883" height="423" alt="Capture d&#39;écran 2026-03-18 053245" src="https://github.com/user-attachments/assets/a471c203-8d13-4122-a046-c9998f1618fb" />
